@@ -1,0 +1,11 @@
+{
+  "dataset_name": "Arabic Heritage OCR Dataset",
+  "base_model": "google/gemma-3-4b-it",
+  "training_framework": "LLaMA Factory",
+  "training_method": "QLoRA",
+  "pdf_count": 4,
+  "image_count": 532,
+  "raw_annotation_count": 484,
+  "train_samples": 387,
+  "validation_samples": 97
+}
