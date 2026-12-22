@@ -82,3 +82,8 @@ This project is intended for research and experimentation. Copyright and licensi
 
 - [Google Gemma 3](https://huggingface.co/google/gemma-3-4b-it) for the base vision-language model.
 - [LLaMA Factory](https://github.com/hiyouga/LLaMA-Factory) for the fine-tuning framework.
+
+## Learning Resource
+This work was also informed by the following tutorial:
+
+[Fine-Tune VLMs for Complex Arabic OCR — The Complete Guide](https://www.youtube.com/watch?v=OGk1N3YwEHI&feature=youtu.be)
