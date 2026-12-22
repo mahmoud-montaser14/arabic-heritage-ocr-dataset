@@ -6,7 +6,6 @@ The project focuses on challenging book pages, including dense Arabic typography
 
 ## Project Resources
 
-- **GitHub Repository:** [Arabic Heritage OCR Dataset](https://github.com/mahmoud-montaser14/arabic-heritage-ocr-dataset)
 - **Kaggle Notebook:** [Gemma 3 4B — Arabic Heritage OCR Fine-Tuning](https://www.kaggle.com/code/reddevils14/gemma-3-4b-arabic-heritage-ocr-fine-tuning)
 - **Hugging Face Base Model:** [google/gemma-3-4b-it](https://huggingface.co/google/gemma-3-4b-it)
 - **Fine-Tuned Hugging Face Repository:** *Add the direct model or LoRA adapter URL here once published.*
